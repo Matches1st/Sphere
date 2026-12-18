@@ -1,0 +1,6 @@
+{
+  "name": "Sphere",
+  "description": "A perfectly white sphere with a black outline inside an endless white void.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
